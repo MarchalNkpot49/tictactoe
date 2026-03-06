@@ -1,0 +1,6 @@
+# Tic Tac Toe - Requirements
+# This app uses only Python standard libraries — no external packages needed.
+
+# tkinter is included with Python 3.x by default.
+# If it's missing (some Linux distros), install it with:
+#   sudo apt-get install python3-tk
